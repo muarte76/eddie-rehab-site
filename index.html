@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eddie.rehab</title>
+  <meta name="description" content="eddie.rehab">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #000;
+    }
+    body {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    /* Fixed size: the photo and the title never resize with the window. */
+    .stage {
+      position: relative;
+      width: 480px;
+      height: 600px;
+      flex: none;
+    }
+    .stage img {
+      display: block;
+      width: 480px;
+      height: 600px;
+    }
+    .stage h1 {
+      position: absolute;
+      top: -44px; /* moved up 84px = three times the 28px font size */
+      left: 0;
+      right: 0;
+      margin: 0;
+      text-align: center;
+      color: #fff;
+      font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 100;
+      font-size: 28px;
+      letter-spacing: 9px;
+      text-indent: 9px; /* balances the spacing so the word sits dead center */
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <img src="stairs.jpg" alt="Lit stairs rising into the dark">
+    <h1>eddie.rehab</h1>
+  </div>
+</body>
+</html>
